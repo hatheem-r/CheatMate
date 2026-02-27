@@ -1,0 +1,3 @@
+// navigate to "rag_env" cond env
+// in backend "uvicorn app.main:app --reload --port 8002"
+// in frontend "npm run dev"
